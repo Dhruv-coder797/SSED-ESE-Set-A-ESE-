@@ -7,8 +7,8 @@ Full-stack Online Bookstore application (React + Vite frontend served via Nginx,
 ## Repository & Image Links
 
 - **GitHub Repository:** `https://github.com/Dhruv-coder797/SSED-ESE-Set-A-ESE-`
-- **Backend Docker Image:** [`dhruvkesarwani/bookstore-backend:1.0.0`](https://hub.docker.com/r/dhruvkesarwani/bookstore-backend) (`dhruvkesarwani/bookstore-backend:latest`)
-- **Frontend Docker Image:** [`dhruvkesarwani/bookstore-frontend:1.0.0`](https://hub.docker.com/r/dhruvkesarwani/bookstore-frontend) (`dhruvkesarwani/bookstore-frontend:latest`)
+- **Backend Docker Image:** [`dhruvdocker86301/bookstore-backend:1.0.0`](https://hub.docker.com/r/dhruvdocker86301/bookstore-backend) (`dhruvdocker86301/bookstore-backend:latest`)
+- **Frontend Docker Image:** [`dhruvdocker86301/bookstore-frontend:1.0.0`](https://hub.docker.com/r/dhruvdocker86301/bookstore-frontend) (`dhruvdocker86301/bookstore-frontend:latest`)
 
 ---
 
@@ -68,13 +68,13 @@ SSED-ESE-Set-A/
 ### 1. Build and Push Docker Images
 
 ```powershell
-docker build -t dhruvkesarwani/bookstore-backend:1.0.0 -t dhairyagoel/bookstore-backend:latest ./backend
-docker build -t dhruvkesarwani/bookstore-frontend:1.0.0 -t dhairyagoel/bookstore-frontend:latest ./frontend
+docker build -t dhruvdocker86301/bookstore-backend:1.0.0 -t dhruvdocker86301/bookstore-backend:latest ./backend
+docker build -t dhruvdocker86301/bookstore-frontend:1.0.0 -t dhruvdocker86301/bookstore-frontend:latest ./frontend
 
-docker push dhruvkesarwani/bookstore-backend:1.0.0
-docker push dhruvkesarwani/bookstore-backend:latest
-docker push dhruvkesarwani/bookstore-frontend:1.0.0
-docker push dhruvkesarwani/bookstore-frontend:latest
+docker push dhruvdocker86301/bookstore-backend:1.0.0
+docker push dhruvdocker86301/bookstore-backend:latest
+docker push dhruvdocker86301/bookstore-frontend:1.0.0
+docker push dhruvdocker86301/bookstore-frontend:latest
 ```
 
 ### 2. Deploy to Kubernetes (Minikube)
